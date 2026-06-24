@@ -1,0 +1,90 @@
+*{
+    margin-left: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    font-family: 'Ppopins',sans-serif;    
+}
+
+ .heading{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding:auto 0 ;
+    margin-bottom: 20px;
+
+ }
+.container{
+   
+    padding-top: 10px;
+    background-color: #fff;
+    box-shadow: 1px 3px 3px 3px rgb(215,215,215);   
+    position: relative;
+    top:50px;
+    
+    border-radius: 6px;
+}
+.container input{
+    width:80%;
+    padding: 20px;
+    height: 13px;
+    border: none;
+    outline: none;    
+    box-shadow: 1px 3px 3px 3px rgb(215,215,215); 
+    font-size: 18px;
+    border-radius: 4px;
+    
+}
+.searchBar{
+    display: flex;     
+    gap: 4px;
+}
+.searchBar button{
+    width: 80px;
+    height: 40px;
+    background-color: orange;
+    box-shadow: 1px 3px 3px 3px rgb(215,215,215); 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+.text{
+    padding: 22px;
+    margin-top: 22px;
+    align-items: center;
+    justify-content: center;
+    margin-left: 20px;
+}
+.text p{
+    margin-top:18px ;
+}
+.text a{
+    padding: 6px 20px;
+    background-color: orange;
+    color: white;
+    text-decoration: none;    
+    border-radius: 5px;
+    border: none;
+    position: relative;
+     box-shadow: 1px 3px 3px 3px rgb(215,215,215); 
+    top:16px;
+}
+.text span{
+    color:rgb(92,91,91) ;
+}
+
+@media screen and(max-width:600px) {
+    .container{
+        width: 80%;
+    }
+  
+    
+}
+.word{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
